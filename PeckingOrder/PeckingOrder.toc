@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Pecking Order
+## Notes: Choose which windows sit in front of which. Type /order to open.
+## Author: HarmlessHarm
+## Version: 1.1.2
+## IconTexture: Interface\AddOns\PeckingOrder\Icon
+## SavedVariables: PeckingOrderDB
+## AddonCompartmentFunc: PeckingOrder_Toggle
+
+Core.lua
+Presets.lua
+Blackthornes.lua
+Picker.lua
+Window.lua
