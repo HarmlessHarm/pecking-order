@@ -1,0 +1,16 @@
+# Read by CurseForge's packager when a tag is pushed. Release steps: CLAUDE.md.
+package-as: PeckingOrder
+
+# Without this the addon would sit in PeckingOrder/PeckingOrder.
+move-folders:
+  PeckingOrder/PeckingOrder: PeckingOrder
+
+# Everything in the repo root ships unless it is listed here. LICENSE ships on purpose.
+ignore:
+  - CLAUDE.md
+  - README.md
+  - icon
+
+manual-changelog:
+  filename: PeckingOrder/CHANGELOG.md
+  markup-type: markdown
